@@ -1,5 +1,7 @@
 # Project Hub
 
+> **Project Hub has moved into Yardmaster.** Since Yardmaster 0.10.0 (December 2026), projects, build health, issues, pull requests, deployments, chat activity and renewals live in the Projects tab of [Yardmaster](https://github.com/g4m35/yardmaster). This repository is archived and no longer updated. [Coming from Project Hub](https://github.com/g4m35/yardmaster/blob/main/docs/PROJECTS.md#coming-from-project-hub) lists what moved, what was dropped, and how to bring your data over.
+
 See which project needs you: connected stacks, GitHub issues, deployments, AI chat activity, and subscription renewals in one private hub.
 
 **Self-hosted alpha.** Each installation belongs to one person. Start locally with no accounts, or deploy your own private cloud copy. This is not a shared multi-user service.
